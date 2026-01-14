@@ -177,25 +177,17 @@ The glider rescue experiment tested whether a strong basin can stabilize a nearb
 
 ## Research Series
 
-This paper is part of an ongoing multi-paper research project exploring the foundations of computation, self-organization, and life-like behavior in discrete dynamical systems.
+This paper is part of a seven-paper research series exploring computation, self-organization, and robustness in discrete dynamical systems.
 
-### Papers in This Series
-
-| # | Paper | Key Contribution |
-|---|-------|------------------|
-| 1 | The Five-Bit Threshold (UCT) | Proves minimum complexity for universal computation |
-| 2 | Stickiness Control | Temporal filtering mechanism for self-maintenance |
-| 3 | Self-Maintenance | Complete framework for engineering life-like behavior |
-| 4 | Substrate Leakiness | Predictive model for life-like potential |
-| **5** | **Temporal Invariants** (this paper) | **Basin of attraction as survival criterion** |
-
-### Recommended Reading Order
-
-1. **UCT** - Establishes complexity-theoretic foundation
-2. **Stickiness** - Introduces temporal filtering mechanism
-3. **Self-Maintenance** - Defines life-like behavior framework
-4. **Leakiness** - Synthesizes into predictive two-axis model
-5. **Temporal Invariants** (this paper) - Uses stickiness as probe to discover basin criterion
+| # | Paper | Repository | Key Contribution |
+|---|-------|------------|------------------|
+| 1 | The Five-Bit Threshold | [UCT](https://github.com/RobinNixon/UCT) | Minimum complexity for universal computation |
+| 2 | Stickiness and Control | [Stickiness](https://github.com/RobinNixon/Stickiness) | Hidden state as mechanism for Control |
+| 3 | Self-Maintenance | [Self-Maintenance](https://github.com/RobinNixon/Self-Maintenance) | 83.7% of ECA rules are life-like under stickiness |
+| 4 | Substrate Leakiness | [Leakiness](https://github.com/RobinNixon/Leakiness) | Two-axis predictive framework (R² = 0.96) |
+| **5** | **Structural Invariants** | **[Invariants](https://github.com/RobinNixon/Invariants)** | Basin criterion for survival under filtering |
+| 6 | Anti-Resonance | [Anti-Resonance](https://github.com/RobinNixon/Anti-Resonance) | Carrier-period modulation of visibility |
+| 7 | Orthogonal Robustness | [Robustness](https://github.com/RobinNixon/Robustness) | Unified framework: four independent axes |
 
 ## Acknowledgements
 
