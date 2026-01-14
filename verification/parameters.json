@@ -1,0 +1,80 @@
+{
+  "experiment_parameters": {
+    "phase_a": {
+      "description": "Baseline substrate characterization",
+      "grid_width_1d": 200,
+      "grid_size_2d": [100, 100],
+      "depths": [1, 2, 4, 8, 16],
+      "timesteps": 500,
+      "burn_in": 100,
+      "initial_density": 0.5,
+      "substrates": ["rule110", "rule54", "rule30", "rule184", "life"]
+    },
+    "phase_b": {
+      "description": "Closure hypothesis test",
+      "depths": [1, 4, 8, 16],
+      "trials_per_structure": 5,
+      "timesteps": 200,
+      "padding_1d": 30,
+      "padding_2d": 20,
+      "structures_1d_per_rule": 23,
+      "structures_life": 12
+    },
+    "phase_c": {
+      "description": "Critical period investigation",
+      "depths": [1, 2, 4, 8, 16, 32, 64],
+      "trials_per_condition": 10,
+      "timesteps": 200,
+      "padding": 30,
+      "oscillators": [
+        {"name": "blinker", "period": 2},
+        {"name": "toad", "period": 2},
+        {"name": "beacon", "period": 2},
+        {"name": "clock", "period": 2},
+        {"name": "caterer", "period": 3},
+        {"name": "mold", "period": 4},
+        {"name": "octagon2", "period": 5},
+        {"name": "pentadecathlon", "period": 15}
+      ]
+    },
+    "phase_d": {
+      "description": "Glider rescue experiment",
+      "grid_size": [100, 100],
+      "depths": [1, 2, 4, 8, 16],
+      "distances": [5, 10, 20],
+      "trials_per_condition": 5,
+      "timesteps": 150,
+      "burn_in": 30,
+      "rescue_fields": ["block", "blinker", "beacon"],
+      "glider_start": [15, 15],
+      "glider_velocity": [0.25, 0.25]
+    }
+  },
+  "metric_parameters": {
+    "compression": {
+      "method": "zlib_lz77",
+      "level": 9
+    },
+    "template_matching": {
+      "search_radius": 3,
+      "correlation_threshold": 0.5
+    },
+    "outcome_classification": {
+      "drift_threshold": 3,
+      "velocity_tolerance": 0.15,
+      "min_valid_measurements": 10
+    }
+  },
+  "ca_rules": {
+    "rule30": "00011110",
+    "rule54": "00110110",
+    "rule110": "01101110",
+    "rule184": "10111000"
+  },
+  "life_rules": {
+    "birth": [3],
+    "survival": [2, 3]
+  },
+  "version": "1.0.0",
+  "last_updated": "2026-01-13"
+}

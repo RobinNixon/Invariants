@@ -1,0 +1,45 @@
+{
+  "description": "Random seeds used for all experiments",
+  "base_seed": 42,
+  "seed_formula": "seed = base_seed + trial + depth*100 + distance*10",
+  "experiments": {
+    "phase_a": {
+      "description": "Single seed for deterministic baseline",
+      "seeds": [42]
+    },
+    "phase_b": {
+      "description": "Seeds per trial",
+      "seeds": [42, 43, 44, 45, 46],
+      "formula": "42 + trial"
+    },
+    "phase_c": {
+      "description": "Seeds per condition",
+      "seeds_per_condition": 10,
+      "formula": "42 + trial + depth*100",
+      "example": {
+        "depth_1_trial_0": 142,
+        "depth_1_trial_1": 143,
+        "depth_2_trial_0": 242
+      }
+    },
+    "phase_d": {
+      "description": "Seeds per condition with distance factor",
+      "seeds_per_condition": 5,
+      "formula": "42 + trial + depth*100 + distance*10",
+      "example": {
+        "depth_1_dist_5_trial_0": 192,
+        "depth_2_dist_10_trial_0": 342,
+        "depth_4_dist_20_trial_0": 642
+      }
+    }
+  },
+  "rng_type": "numpy.random.default_rng",
+  "reproducibility_notes": [
+    "All experiments use NumPy's default random generator",
+    "Seeds are computed deterministically from parameters",
+    "Same seed + same code = identical results",
+    "NumPy version: 1.24+",
+    "Python version: 3.10+"
+  ],
+  "version": "1.0.0"
+}

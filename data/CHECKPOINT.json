@@ -1,0 +1,70 @@
+{
+  "project": "Temporal Invariants Investigation",
+  "round": 4,
+  "phase": "D",
+  "status": "complete",
+  "timestamp": "2026-01-13T00:00:00Z",
+  "core_finding": "Temporal invariance = basin of attraction strength. Basins are INTRINSIC and NON-TRANSFERABLE.",
+  "phase_d_result": {
+    "question": "Can a glider survive by coupling to a nearby basin-possessing structure?",
+    "answer": "NO",
+    "verdict": "NO SHEPHERDING - basins are intrinsic only",
+    "outcomes_observed": ["erasure", "capture"],
+    "outcomes_not_observed": ["shepherding"],
+    "best_rescue_delta": "+7% (blinker at d=8, not significant)",
+    "baseline_survival": {
+      "d=1": "100%",
+      "d>=2": "0%"
+    },
+    "rescue_effect": "Negative or zero - rescue fields often make gliders worse"
+  },
+  "model_evolution": {
+    "phase_a": "Descriptive - substrates differ",
+    "phase_b_v1": "Closure hypothesis - 45.5% (rejected)",
+    "phase_b_v2": "Mass-rate + phase - 92.3%",
+    "phase_c": "Period threshold - none found",
+    "phase_d": "Basin rescue - negative result (basins intrinsic)"
+  },
+  "final_model": {
+    "principle": "SURVIVAL = f(Basin Strength)",
+    "basin_types": {
+      "point": "still life - stable",
+      "cycle": "oscillator - robust",
+      "large": "amplifying - self-reinforcing",
+      "none": "glider - fragile, non-rescuable"
+    },
+    "key_property": "Basins are INTRINSIC - cannot be exported or shared"
+  },
+  "key_discoveries": [
+    "Phase A: Chaos is invariant (already at equilibrium)",
+    "Phase A: Rule 110 collisions become cleaner at depth",
+    "Phase B: Closure necessary but not sufficient",
+    "Phase C: Oscillators survive at all period/depth ratios",
+    "Phase D: Rescue fields harm gliders (deflection/capture)",
+    "Phase D: Basins are intrinsic and non-transferable"
+  ],
+  "negative_results": [
+    "Simple closure fails (Phase B)",
+    "No critical period threshold (Phase C)",
+    "No shepherding regime (Phase D)",
+    "Rescue fields often harmful (Phase D)"
+  ],
+  "surprises": [
+    "Rule 30 stability",
+    "Rule 110 collision enhancement",
+    "Oscillator universal robustness",
+    "Rescue fields make gliders worse"
+  ],
+  "theoretical_implications": [
+    "Cannot stabilize glider-like computation with nearby oscillators",
+    "Temporal filtering selects for basin-possessing structures",
+    "Continuous information (position) destroyed, discrete (phase) survives"
+  ],
+  "files_generated": {
+    "phase_a": ["temporal_invariants.py", "glider_interaction_test.py", "rule54_anomaly.py"],
+    "phase_b": ["phase_b_closure.py", "hypothesis_refinement.py"],
+    "phase_c": ["phase_c_critical_period.py", "phase_c_analysis.py"],
+    "phase_d": ["phase_d_glider_rescue.py", "phase_d_fast.py", "glider_rescue_results.png"]
+  },
+  "investigation_status": "COMPLETE - model established and validated"
+}
